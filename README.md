@@ -390,6 +390,7 @@ APIs and runtimes for AI models, especially LLMs, enable powerful text generatio
 - [Microsoft-Decision-1](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-microsoft-decision) - Microsoft's decision model on Foundry: typed scores and yes/no answers with probabilities instead of text
 - [MiniMax](https://www.minimax.io/) - APIs for language, video, speech, and music models
 - [Mistral](https://mistral.ai/) - Use models in a few clicks with our platform. Download our open models for deep access
+- [MixAI](https://imixai.xyz/) - OpenAI-compatible gateway for GPT, Claude and Gemini with a public catalog of endpoint types and pricing groups
 - [Modal](https://modal.com/) - Run generative AI models, large-scale batch jobs, job queues, and much more
 - [Moonshot AI](https://platform.kimi.ai/) - Hosted API for Kimi language and multimodal models
 - [Morse](https://trymorse.ai/inference) - Private OpenAI-compatible inference for 80+ open models, routed by privacy tier with an open-source enclave
